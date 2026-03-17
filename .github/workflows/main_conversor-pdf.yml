@@ -61,7 +61,7 @@ jobs:
       - name: 'Configure Azure App Settings (Apenas Autenticação Docker)'
         uses: azure/appservice-settings@v1
         with:
-          app-name: 'api-assistentedamsep'
+          app-name: 'conversor-pdf'
           app-settings-json: |
             [
               { "name": "WEBSITES_PORT", "value": "8000", "slotSetting": false },
